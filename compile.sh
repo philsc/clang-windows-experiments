@@ -24,3 +24,10 @@ SDK="$HOME/Downloads/xwin-0.7.0-x86_64-unknown-linux-musl/.xwin-cache/splat/sdk"
     -o hello.o \
     -c \
     hello.cc
+
+"${LD}" \
+    /libpath:"${CRT}"/lib/x86_64 \
+    /libpath:"${SDK}"/lib/um/x86_64 \
+    /libpath:"${SDK}"/lib/ucrt/x86_64 \
+    /out:hello \
+    hello.o
