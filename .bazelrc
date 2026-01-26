@@ -1,2 +1,4 @@
 common --enable_workspace
 common --noenable_bzlmod
+
+build:windows --platforms=//build/platforms:windows_x86-64
