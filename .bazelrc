@@ -2,3 +2,6 @@ common --enable_workspace
 common --noenable_bzlmod
 
 build:windows --platforms=//build/platforms:windows_x86-64
+
+# Disable the auto-detected host toolchain.
+build --repo_env=BAZEL_DO_NOT_DETECT_CPP_TOOLCHAIN=1
